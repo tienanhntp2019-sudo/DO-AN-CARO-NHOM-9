@@ -38,7 +38,8 @@
   https://github.com/tienanhntp2019-sudo/caro-updates
 - **Địa chỉ WebSocket Relay đang vận hành trên Render:**  
   `wss://caro-relay.onrender.com/relay`
-
+- **Link giới thiệu sản phẩm:**  
+  https://www.youtube.com/watch?fbclid=IwY2xjawWI7tNleHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR-7UyC11cV0wW0cDxxBaaOmC7tLGbqqpC_pLeKIq9q3IWjlB7qcdYAer0_LvQ_aem_E8-VkYPF-Kk6T0bazLi0Zg&v=cYoLz5dkjoA&feature=youtu.be
 ---
 
 ## Lời cảm ơn
